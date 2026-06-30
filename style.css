@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 102vh; 
+}
+
+.container {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  width: 630px;
+  display: flex;
+  overflow: hidden;
+}
+
+.text{
+    width: 50%;
+    padding: 35px;
+}
+
+.image img{
+    width: 300px;
+    height: 100%;
+    object-fit: cover;
+}
+
+p{
+    color: hsl(212, 21%, 14%);
+    line-height: 4;
+    font-size: 14px;
+}
+
+.heading1{
+    letter-spacing: 5px;
+}
+
+h2{
+     font-family: "Young Serif";
+    color: black;
+    font-size: 30px;
+    line-height: 1;
+    font-weight: 600;
+}
+
+.desc{
+    line-height: 1.4;
+    font-size: 19px;
+    color: hsl(228, 12%, 48%);
+    margin-top: 24px;
+    margin-bottom: 20px;
+}
+ 
+.newprice{
+    font-size: 40px;
+    color: hsl(158, 36%, 37%);
+    font-weight: 700;
+    font-family: "outfit", serif;
+}
+
+.oldprice{
+    font-size: 17px;
+    color: hsl(212, 21%, 14%);
+    text-decoration: line-through;
+}
+
+.price {
+    display: inline-flex;
+    align-items: center;
+    gap: 20px;
+}
+
+button{
+    width:109%;
+    padding:15px;
+    background:#3d8168;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:14px;
+    cursor:pointer;
+    margin-top: 20px;
+}
+
+
+
+
